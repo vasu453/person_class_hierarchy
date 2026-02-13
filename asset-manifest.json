@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/person_class_hierarchy/static/css/main.2cbe6cfa.css",
+    "main.js": "/person_class_hierarchy/static/js/main.8c2e87fe.js",
+    "static/js/453.7239b273.chunk.js": "/person_class_hierarchy/static/js/453.7239b273.chunk.js",
+    "static/media/logo.svg": "/person_class_hierarchy/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/person_class_hierarchy/index.html",
+    "main.2cbe6cfa.css.map": "/person_class_hierarchy/static/css/main.2cbe6cfa.css.map",
+    "main.8c2e87fe.js.map": "/person_class_hierarchy/static/js/main.8c2e87fe.js.map",
+    "453.7239b273.chunk.js.map": "/person_class_hierarchy/static/js/453.7239b273.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2cbe6cfa.css",
+    "static/js/main.8c2e87fe.js"
+  ]
+}
